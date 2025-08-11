@@ -1,0 +1,65 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 15px;
+    font-family: Helvetica, sans-serif;
+}
+
+
+#calculadora-propina{
+    background-color: darkgrey;
+    height: 50vh;
+    width: 50vw;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 16px;
+    border-radius: 12px;
+}
+
+input{
+    margin: 5px 5px;
+    width: 50%;
+}
+
+#submit{
+    margin-top: 8px;
+    padding: 3px;
+    background-color: rgb(154, 247, 15);
+}
+
+table,th,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 4px;
+}
+footer{
+    background-color: #222;
+    color: white;
+    padding: 15px 0;
+    width: 100vw;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    height: 160px;
+    display: flex;
+    flex-direction: column;
+}
+#enlace{
+    color: white;
+}
+img{
+    height : 32%;
+    width: 32%;
+    object-fit: contain /* mantiene la relacion de aspecto y se ajusta al cuadro */
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de propina</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1>Calculadora de propinas</h1>
+
+
+    <form id="calculadora-propina">
+        <label for="monto-cuenta">Ingresa el monto total de la cuenta</label>
+            <input id="monto-cuenta" type="number" placeholder="Ingresa el monto" required>
+
+            <label for="porcentaje">Ingresa el porcentaje de propina</label>
+            <input id="porcentaje" type="number" placeholder="ingresa el monto de la propina" required>
+
+            <input type="submit" value="Enviar" id="submit">
+
+            <div>
+                <p>Factura</p>
+                <table>
+                    <tr>
+                        <th>Monto total</th>
+                        <td id="monto-total-tabla">0 $</td>
+                    </tr>
+                    <tr>
+                        <th>Porcentaje</th>
+                        <td id="porcentaje-tabla">0 $</td>
+                    </tr>
+
+                    <tr>
+                        <th>Propina</th>
+                        <td id="propina-tabla">0 +</td>
+                    </tr>
+                    <tr>
+                        <th>Total a pagar</th>
+                        <td id="total-a-pagar-tabla">0 $</td>
+                    </tr>
+                </table>
+       
+
+            </div>
+
+    </form>
+        
+
+    <footer id="footer">
+        Pagina web realizada por : Gabriel Pino
+        <a href="https://github.com/DevGabrx" target="_blank" id="enlace">Github : DevGabrx</a>
+        <p>Tecnologias utilizadas</p>
+        <div id="imagen">
+            <img src="pngegg.png" title="HTML , CSS Y JS">
+
+        </div>
+        
+    </footer>
+
+
+    <script src="app.js"></script>
+    
+</body>
+</html>
